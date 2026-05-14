@@ -286,7 +286,17 @@ def use_color(mode):
 
 def parse_args(argv):
     parser = ChineseArgumentParser(
-        description="通过宝塔 API 部署本地目录：先打包成 zip，上传到远端目录，再解压覆盖。"
+        description="通过宝塔 API 部署本地目录：先打包成 zip，上传到远端目录，再解压覆盖。",
+        epilog=(
+            "Examples:\n"
+            "  预演部署，不连接宝塔：\n"
+            "    python3 bt_zip_deploy.py ./site-demo --panel http://1.2.3.4:8888 "
+            "--remote /www/wwwroot/example.com --dry-run\n\n"
+            "  真实部署，密钥从 BT_KEY 读取：\n"
+            "    BT_KEY='your-api-key' python3 bt_zip_deploy.py ./site-demo "
+            "--panel http://1.2.3.4:8888 --remote /www/wwwroot/example.com --report-files"
+        ),
+        formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     parser.add_argument("source", metavar="SOURCE_DIR", help="要部署的本地目录")
     parser.add_argument("--panel", required=True, metavar="PANEL_URL", help="宝塔面板地址，例如 http://1.2.3.4:8888")
