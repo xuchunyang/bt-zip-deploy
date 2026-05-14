@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>云端服务演示页</title>
+    <link rel="stylesheet" href="./assets/styles.css">
+  </head>
+  <body class="page web-page">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="云端服务首页">
+        <span class="brand-mark"></span>
+        <span>云端服务</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">能力</a>
+        <a href="#process">流程</a>
+        <a href="./h5.html">H5 页面</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Simple Static Demo</p>
+          <h1>快速上线一个清爽的网站展示页</h1>
+          <p class="lead">
+            这个页面用于测试宝塔 API 自动上传、解压和静态站点访问流程。内容简洁，结构清楚，适合先跑通部署链路。
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#features">查看内容</a>
+            <a class="button secondary" href="./h5.html">打开 H5</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="./assets/cloud-workspace.svg" alt="云端服务插画">
+        </figure>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">What It Includes</p>
+          <h2>三块基础内容</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">01</span>
+            <h3>静态首页</h3>
+            <p>用于验证普通网页访问、图片引用和 CSS 样式加载是否正常。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">02</span>
+            <h3>移动 H5</h3>
+            <p>移动端优先布局，适合测试手机浏览器和微信内置浏览器展示。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">03</span>
+            <h3>图片资源</h3>
+            <p>内置一张 SVG 图片，上传后可确认静态资源路径是否正确。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="section process">
+        <div>
+          <p class="eyebrow">Deploy Flow</p>
+          <h2>后续上传流程</h2>
+        </div>
+        <ol class="steps">
+          <li>压缩当前目录为 zip 包</li>
+          <li>调用宝塔上传接口传到站点目录</li>
+          <li>调用宝塔解压接口释放文件</li>
+          <li>访问域名检查页面效果</li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>
