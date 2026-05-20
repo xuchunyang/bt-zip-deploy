@@ -1,0 +1,31 @@
+{
+  "name": "bt-zip-deploy",
+  "version": "1.0.0",
+  "description": "通过宝塔面板 API 部署本地目录：先打包成 zip，上传到远端目录，再解压覆盖",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "bt-zip-deploy": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "baota",
+    "宝塔",
+    "deploy",
+    "zip",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "yazl": "^2.5.1"
+  }
+}
