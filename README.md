@@ -1,5 +1,10 @@
 # bt-zip-deploy
 
+[![npm version](https://img.shields.io/npm/v/bt-zip-deploy.svg)](https://www.npmjs.com/package/bt-zip-deploy)
+[![npm downloads](https://img.shields.io/npm/dm/bt-zip-deploy.svg)](https://www.npmjs.com/package/bt-zip-deploy)
+[![license](https://img.shields.io/npm/l/bt-zip-deploy.svg)](https://github.com/yourusername/bt-zip-deploy/blob/main/LICENSE)
+[![node version](https://img.shields.io/node/v/bt-zip-deploy.svg)](https://www.npmjs.com/package/bt-zip-deploy)
+
 通过宝塔面板 API 部署本地目录：先打包成 zip，上传到远端目录，再解压覆盖。
 
 ## 安装
